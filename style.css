@@ -10,4 +10,6 @@ header{
 }
 section{
 background-color: burlywood;
+padding: 16px;
+margin: 16px;
 }
